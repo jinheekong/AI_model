@@ -1,0 +1,18 @@
+평균 정확도: 80.69% (±0.99)
+
+Fold별 정확도:
+  Fold 1: 81.02%
+  Fold 2: 80.29%
+  Fold 3: 81.58%
+  Fold 4: 78.95%
+  Fold 5: 81.60%
+
+              precision    recall  f1-score   support
+
+     neutral     0.7719    0.7868    0.7793       258
+risk_posture     0.6944    0.6614    0.6775       189
+  repetitive     0.9674    0.9889    0.9780       180
+
+    accuracy                         0.8070       627
+   macro avg     0.8112    0.8124    0.8116       627
+weighted avg     0.8047    0.8070    0.8057       627
